@@ -50,7 +50,7 @@ SigninLogs
 | where UserPrincipalName == "m.chen@lab.contoso.com" and IPAddress == "203.0.113.45" and ResultType == 0
 ```
 
-This query lives here instead of in `detections/` because it hard codes one incident. A detection should stay generic.
+This query lives here instead of in `detections/` because its specific to this one user/incident. A detection should stay generic.
 
 ## What I learned
 
