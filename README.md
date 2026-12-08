@@ -4,7 +4,7 @@ A hands on detection engineering lab: threat hunts written as code in KQL, mappe
 
 ## Why I built this
 
-I'm the sole security analyst at a regulated community bank. I investigate alerts every week, but I wanted to practice the engineering side: building detections the way security teams do, in version control, documented, reviewed, and eventually tested automatically.
+I'm a cybersecurity analyst at a regulated community bank. I investigate alerts regularly, but I wanted to practice the engineering side: building detections the way security teams do, in version control, documented, reviewed, and eventually tested automatically.
 
 Everything here runs on free tooling and synthetic data. Nothing comes from my employer.
 
