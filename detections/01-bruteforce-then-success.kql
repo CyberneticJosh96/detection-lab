@@ -1,0 +1,10 @@
+// Hunt: Brute force followed by successful sign-in
+// ATT&CK: T1110.001 Password Guessing; T1078.004 Valid Accounts: Cloud Accounts
+// Data: SigninLogs (Entra ID style sign-in logs)
+// Logic: Detection query 
+// Tuning notes: <threshold of 10, and the no time window trade-off>
+
+SigninLogs
+| summarize Failures = countif(ResultType != 0), Successes = countif(ResultType == 0), FirstFailure = minif(TimeGenerated, ResultType !=0), LastSuccess = maxif(TimeGenerated, ResultType == 0) by UserPrincipalName, IPAddress 
+| where Failures >= 10 and LastSuccess > FirstFailure
+| sort by Failures desc 
